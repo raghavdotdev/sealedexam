@@ -1,0 +1,23 @@
+{
+  "name": "@sealedexam/scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "seal": "tsx src/seal-paper.ts",
+    "register-candidate": "tsx src/register-candidate.ts",
+    "submit-answer": "tsx src/submit-answer.ts"
+  },
+  "dependencies": {
+    "@sealedexam/shared": "0.1.0",
+    "libsodium-wrappers": "^0.7.13",
+    "undici": "^6.19.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.1.0",
+    "tsx": "^4.16.5",
+    "typescript": "^5.5.4"
+  }
+}

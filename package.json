@@ -1,0 +1,28 @@
+{
+  "name": "sealedexam",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source secure exam delivery protocol and reference implementation.",
+  "license": "MIT",
+  "workspaces": [
+    "shared",
+    "server",
+    "client-web",
+    "scripts"
+  ],
+  "scripts": {
+    "postinstall": "node --experimental-strip-types scripts/src/fix-libsodium-esm.ts || tsx scripts/src/fix-libsodium-esm.ts || true",
+    "build": "npm run build --workspace=@sealedexam/shared && npm run build --workspace=@sealedexam/server && npm run build --workspace=@sealedexam/client-web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev:server": "npm run dev --workspace=@sealedexam/server",
+    "dev:client": "npm run dev --workspace=@sealedexam/client-web",
+    "seal-paper": "npm run seal --workspace=@sealedexam/scripts"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.5",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

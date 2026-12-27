@@ -1,0 +1,49 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
+.yarn/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+.next/
+.vite/
+.turbo/
+
+# TypeScript / IDE
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env / secrets — these MUST NEVER be committed
+.env
+.env.*
+*.pem
+*.key
+secrets/
+keys/
+
+# Runtime data
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Test artifacts
+coverage/
+.nyc_output/
+
+# Sealed paper artifacts (dev mock)
+scripts/out/
+*.sealed

@@ -1,0 +1,41 @@
+{
+  "title": "SealedExam dev paper — Mock Aptitude Test",
+  "instructions": "60 minutes. No external resources. Each question is single-correct-answer MCQ.",
+  "questions": [
+    {
+      "id": "Q1",
+      "type": "mcq",
+      "stem": "If 3x + 7 = 22, what is x?",
+      "options": ["3", "5", "7", "15"],
+      "correct": 1
+    },
+    {
+      "id": "Q2",
+      "type": "mcq",
+      "stem": "Which of the following is a prime number?",
+      "options": ["21", "27", "29", "33"],
+      "correct": 2
+    },
+    {
+      "id": "Q3",
+      "type": "mcq",
+      "stem": "A train travels 120 km in 1.5 hours. What is its average speed?",
+      "options": ["60 km/h", "75 km/h", "80 km/h", "90 km/h"],
+      "correct": 2
+    },
+    {
+      "id": "Q4",
+      "type": "mcq",
+      "stem": "What is the next number: 2, 6, 12, 20, 30, ___?",
+      "options": ["36", "40", "42", "48"],
+      "correct": 2
+    },
+    {
+      "id": "Q5",
+      "type": "mcq",
+      "stem": "If APPLE is coded as BQQMF, what is BANANA coded as?",
+      "options": ["CBOBPB", "CBOBOB", "CBOBOA", "CCOBOB"],
+      "correct": 1
+    }
+  ]
+}
